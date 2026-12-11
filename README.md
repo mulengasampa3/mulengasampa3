@@ -9,7 +9,7 @@
 </p>
 
 <p>
-    For the past 2 incredible years, I’ve been riding the thrilling rollercoaster that is software development —
+    For the past 3 incredible years, I’ve been riding the thrilling rollercoaster that is software development —
     building, breaking (intentionally, of course 😅), and bringing bold ideas to life through lines of logic and a dash
     of imagination.
 </p>
